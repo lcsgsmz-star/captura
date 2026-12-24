@@ -109,7 +109,7 @@ A versão completa ainda não está à venda.
 
 ## Instalar
 
-O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11, em computadores de 64 bits com um Linux de 2020 para cá e em celulares e tablets com Android 7 ou mais novo. As versões para iPhone, iPad e Mac chegam em breve.
+O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11, em computadores de 64 bits com um Linux de 2020 para cá e em celulares e tablets com Android 7 ou mais novo. As versões para iPhone e Mac chegam em breve.
 
 ### Android
 
