@@ -4,7 +4,7 @@
 
 [English](https://capturavideo.duckdns.org/en) | [Español](https://capturavideo.duckdns.org/es)
 
-O Captura é um programa para Windows 10, Windows 11 e Linux que grava lives do TikTok e do X e baixa vídeos e fotos dos dois e do Instagram. Tudo fica salvo no seu computador.
+O Captura grava lives do TikTok e do X e baixa vídeos e fotos dos dois e do Instagram. Funciona em celulares Android, no Windows 10, no Windows 11 e no Linux. Tudo fica salvo no seu aparelho.
 
 **[Baixar a versão mais nova](https://github.com/lcsgsmz-star/captura/releases/latest)**, [ver o site oficial](https://capturavideo.duckdns.org) ou [saber o que mudou em cada versão](NOVIDADES.md).
 
@@ -57,11 +57,22 @@ Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtr
 
 ![A tela Meus vídeos, com lives, vídeos e fotos em uma grade.](imagens/meus-videos.webp)
 
+### No celular
+
+É o mesmo Captura, com a mesma conta, em celulares e tablets com Android 7 ou mais novo.
+
+- **Grava com a tela apagada.** Um aviso fixo mostra há quanto tempo a gravação está andando.
+- **Volta sozinho.** Se o Android fechar o Captura no meio de uma live, ele abre de novo e continua a gravar. O que já estava gravado fica guardado.
+- **Recebe links dos outros aplicativos.** No TikTok, no X ou no Instagram, toque em Compartilhar e escolha o Captura.
+- **Leve em celulares simples.** Quando não há nada para fazer, a parte pesada se fecha sozinha.
+
+<img src="imagens/celular-ao-vivo.webp" alt="O Captura no celular, gravando uma live do TikTok." width="260"> <img src="imagens/celular-meus-videos.webp" alt="A tela Meus vídeos no celular, com os vídeos e as fotos salvos." width="260">
+
 ### Dois jeitos de usar
 
 O **modo simples** faz uma pergunta de cada vez e pede só o que falta. O **modo avançado** junta tudo em um painel, aceita vários links de uma vez e deixa você mudar os blocos de lugar. Um botão no alto do programa troca de um para o outro.
 
-O programa fala português, inglês e espanhol. Ele abre no idioma do computador, e dá para trocar em Ajustes.
+O Captura fala português, inglês e espanhol. Ele abre no idioma do aparelho, e dá para trocar em Ajustes.
 
 ![O painel do modo avançado.](imagens/painel.webp)
 
@@ -98,7 +109,28 @@ A versão completa ainda não está à venda.
 
 ## Instalar
 
-Você precisa de internet e de um computador com Windows 10 ou 11, ou com um Linux de 64 bits de 2020 em diante. Não há versão para celular nem para Mac.
+O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11, em computadores de 64 bits com um Linux de 2020 para cá e em celulares e tablets com Android 7 ou mais novo. Não há versão para iPhone nem para Mac.
+
+### Android
+
+1. **Baixe o arquivo** `Captura-1.2.0-android.apk`, na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). Ele serve em quase todo celular com Android 7 ou mais novo.
+2. **Abra o arquivo.** O celular avisa que o navegador não pode instalar aplicativos. Toque em **Configurações**, ligue **Permitir desta fonte** e volte. Se o Play Protect mostrar um aviso, toque em **Mais detalhes** e em **Instalar mesmo assim**. Faça isso só com o arquivo baixado daqui ou do site oficial.
+3. **Entre na sua conta.** É a mesma do computador. Se ainda não tem, crie na primeira tela.
+4. **Aceite os dois pedidos do Captura.** Ao gravar ou acompanhar alguém pela primeira vez, ele pede para mostrar avisos e para continuar ligado com a tela apagada.
+
+<details>
+<summary>Quero um arquivo menor, só para o processador do meu celular</summary>
+
+| Final do nome | Para quem é |
+|---|---|
+| `arm64-v8a` | Quase todo celular de 2017 para cá |
+| `armeabi-v7a` | Celulares antigos e alguns dos mais simples |
+| `x86_64` | Chromebooks e alguns tablets |
+| `x86` | Alguns celulares e tablets antigos |
+
+Se não souber qual é o seu, fique com o arquivo sem esses nomes. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
+
+</details>
 
 ### Windows
 
@@ -129,15 +161,15 @@ O resultado precisa ser igual ao código da versão. O mesmo código aparece no 
 
 </details>
 
-Para desinstalar, use as Configurações do Windows, em Aplicativos, ou a loja de aplicativos do Linux. O `.AppImage` não instala nada: basta apagar o arquivo. Os vídeos e o histórico continuam no computador.
+Para desinstalar, use as Configurações do Windows, em Aplicativos, ou a loja de aplicativos do Linux. O `.AppImage` não instala nada: basta apagar o arquivo. No computador, os vídeos e o histórico continuam no lugar. No Android, segure o ícone do Captura e escolha Desinstalar: os vídeos continuam no celular, e o histórico é apagado.
 
 ## Atualizações
 
-O programa confere sozinho se há versão nova, ao abrir e a cada 6 horas. Quando há, aparece o botão **Atualizar agora**. Os seus vídeos e o seu histórico continuam como estão. Cada atualização é conferida antes de ser instalada, e o Captura recusa um arquivo que não tenha saído daqui.
+O Captura confere sozinho se há versão nova, ao abrir e a cada 6 horas. Quando há, aparece o botão **Atualizar agora**. No Android, o celular pede a sua confirmação antes de instalar. Os seus vídeos e o seu histórico continuam como estão. Cada atualização é conferida antes de ser instalada, e o Captura recusa um arquivo que não tenha saído daqui.
 
 ## O que o Captura guarda sobre você
 
-Os vídeos, os perfis que você procura e os logins das redes ficam só no seu computador.
+Os vídeos, os perfis que você procura e os logins das redes ficam só no seu computador ou no seu celular.
 
 O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do programa, último uso, aceite dos termos e registros de acesso, por 6 meses. Em Ajustes você vê tudo isso e pode apagar a conta. O texto completo está em [O que o Captura guarda sobre você](https://capturavideo.duckdns.org/privacidade), e as regras de uso, nos [Termos](https://capturavideo.duckdns.org/termos).
 
@@ -145,7 +177,9 @@ O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do p
 
 **Posso guardar qualquer vídeo?** Guarde só o que é seu ou o que você tem autorização para guardar.
 
-**Onde os arquivos ficam?** Na sua pasta Vídeos, dentro de uma pasta chamada Captura. Dá para escolher outro lugar em Ajustes.
+**Onde os arquivos ficam?** Em uma pasta chamada Captura. No computador, ela fica na sua pasta Vídeos. No celular, na pasta Download, e os vídeos aparecem na galeria. Dá para escolher outro lugar em Ajustes.
+
+**O celular fecha o Captura no meio da gravação. O que eu faço?** No Captura, abra Ajustes e vá até a parte Celular. Ali você libera os avisos e a bateria, e em algumas marcas aparece também o caminho para a tela que impede o fechamento. Se o Android fechar o Captura mesmo assim, ele volta sozinho e continua a gravar.
 
 **Esqueci a minha senha.** Escreva para [captura.contato.app@gmail.com](mailto:captura.contato.app@gmail.com), do e-mail da sua conta, e peça uma senha nova.
 
@@ -156,4 +190,4 @@ O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do p
 - Algo não funcionou, ou você tem uma ideia: [abra um aviso](https://github.com/lcsgsmz-star/captura/issues/new/choose). Ele é público, então não escreva senhas nem dados pessoais.
 - Assunto da sua conta, ou algo particular: [captura.contato.app@gmail.com](mailto:captura.contato.app@gmail.com).
 
-O Captura não tem ligação com o TikTok, o X, o Instagram ou a Microsoft. As pessoas e as publicações das imagens são desenhos feitos para a demonstração.
+O Captura não tem ligação com o TikTok, o X, o Instagram, a Microsoft ou o Google. As pessoas e as publicações das imagens são desenhos feitos para a demonstração.

@@ -1,5 +1,11 @@
 # O que mudou em cada versão
 
+## 1.2.0
+
+- O Captura agora funciona em celulares e tablets com Android 7 ou mais novo, com a mesma conta do computador.
+- A gravação continua com a tela apagada. Se o Android fechar o app no meio de uma live, ele volta sozinho e continua a gravar.
+- No TikTok, no X ou no Instagram, dá para mandar um link direto para o Captura pelo botão Compartilhar.
+
 ## 1.1.0
 
 - O Captura agora funciona no Windows 10 e no Linux.

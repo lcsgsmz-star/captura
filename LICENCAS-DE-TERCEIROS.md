@@ -10,6 +10,12 @@ O código-fonte dessa cópia está em <https://github.com/FFmpeg/FFmpeg/commit/3
 
 Os arquivos do Linux levam o FFmpeg 8.1.3, também sem mudanças, na versão pronta de [BtbN](https://github.com/BtbN/FFmpeg-Builds). O código-fonte está em <https://github.com/FFmpeg/FFmpeg/commit/945159fc5b>.
 
+O aplicativo do Android leva o FFmpeg 8.1.3 montado por nós a partir do código oficial, sem mudanças, com o [x264](https://www.videolan.org/developers/x264.html) e o [LAME](https://lame.sourceforge.io) 3.100. A receita usada para montar vai dentro do aplicativo, na tela **Ajuda**, junto com os endereços do código-fonte:
+
+- <https://ffmpeg.org/releases/ffmpeg-8.1.3.tar.xz>
+- <https://code.videolan.org/videolan/x264/-/commit/b35605ace3ddf7c1a5d67a2eb553f034aef41d55>
+- <https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz>
+
 ## Os outros
 
 | Programa | Versão | Licença |
