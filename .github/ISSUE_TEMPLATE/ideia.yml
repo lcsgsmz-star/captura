@@ -1,0 +1,10 @@
+name: Tenho uma ideia
+description: Algo que deixaria o Captura melhor para você.
+labels: ["ideia"]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: O que você gostaria de fazer?
+    validations:
+      required: true

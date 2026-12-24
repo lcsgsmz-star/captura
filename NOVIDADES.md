@@ -1,0 +1,16 @@
+# O que mudou em cada versão
+
+## 1.0.0
+
+A primeira versão pública.
+
+- Lives do TikTok e do X gravadas no seu computador, até 2 ao mesmo tempo na versão grátis, com a imagem ao vivo na tela.
+- Batalhas do TikTok, com a opção de deixar a outra pessoa de fora.
+- Vídeos, fotos e stories do TikTok, do X e do Instagram, com até 5 downloads ao mesmo tempo na versão grátis.
+- Perfis acompanhados, com aviso quando a live começa.
+- A tela Meus vídeos, com pastas, cortes e filtros.
+- Modo simples, com passo a passo, e modo avançado, com painel.
+- Programa para Windows 11, com ícone perto do relógio, avisos do Windows e atualização pelo próprio programa.
+- Conta do Captura, com e-mail e senha. Em Ajustes, **Ver meus dados** mostra tudo o que o servidor guarda sobre ela.
+
+Usou uma versão de teste, com número 7 ou 8? Baixe e instale a 1.0.0 por cima. Os seus vídeos e o seu histórico continuam. As versões de teste não recebem as próximas atualizações.

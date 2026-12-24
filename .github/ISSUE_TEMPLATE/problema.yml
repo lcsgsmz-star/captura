@@ -1,0 +1,27 @@
+name: Algo não funcionou
+description: Conte o que aconteceu para a gente conseguir consertar.
+labels: ["problema"]
+body:
+  - type: markdown
+    attributes:
+      value: Este aviso é público. Não escreva senhas, e-mails nem dados pessoais.
+  - type: textarea
+    id: caso
+    attributes:
+      label: O que aconteceu?
+      placeholder: Colei o link de um vídeo do TikTok e apareceu a mensagem...
+    validations:
+      required: true
+  - type: dropdown
+    id: rede
+    attributes:
+      label: Em qual rede?
+      options: [TikTok, X, Instagram, Não tem a ver com uma rede]
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Captura
+      description: Aparece nas Configurações do Windows, em Aplicativos. Se não achar, deixe em branco.
+      placeholder: "1.0.0"
