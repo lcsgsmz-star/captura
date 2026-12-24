@@ -100,8 +100,8 @@ As duas fazem as mesmas coisas. O que muda é quanto dá para fazer ao mesmo tem
 
 | | Grátis | Completa |
 |---|---|---|
-| Lives gravando juntas | 2 | 6 |
-| Vídeos baixando juntos | 5 | 8 |
+| Lives gravando juntas | 3 | 15 |
+| Vídeos baixando juntos | 10 | 40 |
 
 Quem passa do limite não perde nada: os downloads esperam a vez, e a live de quem você acompanha começa a gravar assim que outra termina.
 
@@ -109,11 +109,11 @@ A versão completa ainda não está à venda.
 
 ## Instalar
 
-O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11, em computadores de 64 bits com um Linux de 2020 para cá e em celulares e tablets com Android 7 ou mais novo. Não há versão para iPhone nem para Mac.
+O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11, em computadores de 64 bits com um Linux de 2020 para cá e em celulares e tablets com Android 7 ou mais novo. As versões para iPhone, iPad e Mac chegam em breve.
 
 ### Android
 
-1. **Baixe o arquivo** `Captura-1.2.0-android.apk`, na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). Ele serve em quase todo celular com Android 7 ou mais novo.
+1. **Baixe o arquivo** `Captura-1.2.1-android.apk`, na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). Ele serve em quase todo celular com Android 7 ou mais novo.
 2. **Abra o arquivo.** O celular avisa que o navegador não pode instalar aplicativos. Toque em **Configurações**, ligue **Permitir desta fonte** e volte. Se o Play Protect mostrar um aviso, toque em **Mais detalhes** e em **Instalar mesmo assim**. Faça isso só com o arquivo baixado daqui ou do site oficial.
 3. **Entre na sua conta.** É a mesma do computador. Se ainda não tem, crie na primeira tela.
 4. **Aceite os dois pedidos do Captura.** Ao gravar ou acompanhar alguém pela primeira vez, ele pede para mostrar avisos e para continuar ligado com a tela apagada.
@@ -150,11 +150,11 @@ Se não souber qual é o seu, fique com o arquivo sem esses nomes. Na primeira a
 Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell (no Linux, o Terminal) na pasta do arquivo e compare:
 
 ```powershell
-Get-FileHash ".\Captura-1.1.0.exe"
+Get-FileHash ".\Captura-1.2.1.exe"
 ```
 
 ```bash
-sha256sum Captura-1.1.0.deb
+sha256sum Captura-1.2.1.deb
 ```
 
 O resultado precisa ser igual ao código da versão. O mesmo código aparece no site oficial.

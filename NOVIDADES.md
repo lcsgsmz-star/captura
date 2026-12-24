@@ -1,5 +1,10 @@
 # O que mudou em cada versão
 
+## 1.2.1
+
+- A versão grátis agora grava até 3 lives e baixa até 10 vídeos ao mesmo tempo.
+- Se a memória do aparelho estiver quase cheia, o Captura baixa menos vídeos por vez, para não travar.
+
 ## 1.2.0
 
 - O Captura agora funciona em celulares e tablets com Android 7 ou mais novo, com a mesma conta do computador.
