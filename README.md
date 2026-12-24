@@ -2,11 +2,13 @@
 
 # Captura
 
-O Captura é um programa para Windows 11 que grava lives do TikTok e do X e baixa vídeos e fotos dos dois e do Instagram. Tudo fica salvo no seu computador.
+[English](https://capturavideo.duckdns.org/en) | [Español](https://capturavideo.duckdns.org/es)
+
+O Captura é um programa para Windows 10, Windows 11 e Linux que grava lives do TikTok e do X e baixa vídeos e fotos dos dois e do Instagram. Tudo fica salvo no seu computador.
 
 **[Baixar a versão mais nova](https://github.com/lcsgsmz-star/captura/releases/latest)**, [ver o site oficial](https://capturavideo.duckdns.org) ou [saber o que mudou em cada versão](NOVIDADES.md).
 
-> O Captura é grátis para usar, mas não tem código aberto. Aqui ficam o instalador e as informações sobre o programa. Veja a [licença](LICENSE.md).
+> O Captura é grátis para usar, mas não tem código aberto. Aqui ficam os arquivos para instalar e as informações sobre o programa. Veja a [licença](LICENSE.md).
 
 - [O que ele faz](#o-que-ele-faz)
 - [O que funciona em cada rede](#o-que-funciona-em-cada-rede)
@@ -51,13 +53,15 @@ Diga quem você quer acompanhar. O Captura confere a cada minuto e meio, mais ou
 
 ### Ver o que já salvei
 
-Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtros. O que você apaga vai para a Lixeira do Windows.
+Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtros. O que você apaga vai para a Lixeira do computador.
 
 ![A tela Meus vídeos, com lives, vídeos e fotos em uma grade.](imagens/meus-videos.webp)
 
 ### Dois jeitos de usar
 
 O **modo simples** faz uma pergunta de cada vez e pede só o que falta. O **modo avançado** junta tudo em um painel, aceita vários links de uma vez e deixa você mudar os blocos de lugar. Um botão no alto do programa troca de um para o outro.
+
+O programa fala português, inglês e espanhol. Ele abre no idioma do computador, e dá para trocar em Ajustes.
 
 ![O painel do modo avançado.](imagens/painel.webp)
 
@@ -94,26 +98,38 @@ A versão completa ainda não está à venda.
 
 ## Instalar
 
-Você precisa de um computador com Windows 11 e de internet. Não há versão para celular nem para Mac.
+Você precisa de internet e de um computador com Windows 10 ou 11, ou com um Linux de 64 bits de 2020 em diante. Não há versão para celular nem para Mac.
 
-1. **Baixe o instalador** na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). Vai tudo junto, e não é preciso ter senha de administrador.
+### Windows
+
+1. **Baixe o instalador** na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). É o que termina em `.exe`. Vai tudo junto, e não é preciso ter senha de administrador.
 2. **Abra o arquivo.** O Windows pode mostrar o aviso "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**. Ele aparece porque o instalador ainda não tem assinatura digital, que é paga. Faça isso só com o arquivo baixado daqui ou do site oficial.
 3. **Crie a sua conta** do Captura, com e-mail e senha, na primeira tela.
+
+### Linux
+
+1. **Baixe o arquivo do seu Linux.** Para Ubuntu, Mint e Debian, o que termina em `.deb`. Para os outros, o que termina em `.AppImage`.
+2. **Abra o arquivo.** O `.deb` abre na loja de aplicativos: clique em Instalar e escreva a senha do computador. No `.AppImage`, clique com o botão direito, abra Propriedades e ligue a opção de executar como programa. Depois é só abrir.
+3. **Crie a sua conta** do Captura, na primeira tela.
 
 <details>
 <summary>Conferir se o arquivo é o verdadeiro</summary>
 
-Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell na pasta do arquivo e compare:
+Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell (no Linux, o Terminal) na pasta do arquivo e compare:
 
 ```powershell
-Get-FileHash ".\Captura-1.0.0.exe"
+Get-FileHash ".\Captura-1.1.0.exe"
+```
+
+```bash
+sha256sum Captura-1.1.0.deb
 ```
 
 O resultado precisa ser igual ao código da versão. O mesmo código aparece no site oficial.
 
 </details>
 
-Para desinstalar, use as Configurações do Windows, em Aplicativos. Os vídeos e o histórico continuam no computador.
+Para desinstalar, use as Configurações do Windows, em Aplicativos, ou a loja de aplicativos do Linux. O `.AppImage` não instala nada: basta apagar o arquivo. Os vídeos e o histórico continuam no computador.
 
 ## Atualizações
 

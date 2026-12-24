@@ -1,5 +1,10 @@
 # O que mudou em cada versão
 
+## 1.1.0
+
+- O Captura agora funciona no Windows 10 e no Linux.
+- O programa e o site falam português, inglês e espanhol. O programa abre no idioma do computador, e dá para trocar em Ajustes.
+
 ## 1.0.0
 
 A primeira versão pública.

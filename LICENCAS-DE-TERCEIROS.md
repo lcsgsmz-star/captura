@@ -4,9 +4,11 @@ O Captura usa os programas livres abaixo. Cada um continua com o dono e com a li
 
 ## FFmpeg
 
-O instalador leva uma cópia do [FFmpeg](https://ffmpeg.org) 8.1.2, sem mudanças, na versão pronta de [gyan.dev](https://www.gyan.dev/ffmpeg/builds/). Ele roda como um programa separado, sob a [GNU GPL versão 3](https://www.gnu.org/licenses/gpl-3.0.html).
+O instalador do Windows leva uma cópia do [FFmpeg](https://ffmpeg.org) 8.1.2, sem mudanças, na versão pronta de [gyan.dev](https://www.gyan.dev/ffmpeg/builds/). Ele roda como um programa separado, sob a [GNU GPL versão 3](https://www.gnu.org/licenses/gpl-3.0.html).
 
 O código-fonte dessa cópia está em <https://github.com/FFmpeg/FFmpeg/commit/38b88335f9>. Se não conseguir baixar de lá, escreva para [captura.contato.app@gmail.com](mailto:captura.contato.app@gmail.com).
+
+Os arquivos do Linux levam o FFmpeg 8.1.3, também sem mudanças, na versão pronta de [BtbN](https://github.com/BtbN/FFmpeg-Builds). O código-fonte está em <https://github.com/FFmpeg/FFmpeg/commit/945159fc5b>.
 
 ## Os outros
 
@@ -14,6 +16,8 @@ O código-fonte dessa cópia está em <https://github.com/FFmpeg/FFmpeg/commit/3
 |---|---|---|
 | Python | 3.14 | PSF-2.0 |
 | Microsoft WebView2 | | BSD-3-Clause |
+| Electron (Linux) | 45.8.2 | MIT |
+| D-DIN e Selawik (Linux) | | OFL-1.1 |
 | Simple Icons | | CC0-1.0 |
 | annotated-doc | 0.0.7 | MIT |
 | annotated-types | 0.8.0 | MIT |
