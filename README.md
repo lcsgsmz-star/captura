@@ -4,9 +4,9 @@
 
 [English](https://capturavideo.duckdns.org/en) | [Español](https://capturavideo.duckdns.org/es)
 
-O Captura grava lives do TikTok e do X e baixa vídeos e fotos dos dois e do Instagram. Funciona em celulares Android, no Windows 10, no Windows 11 e no Linux. Tudo fica salvo no seu aparelho.
+O Captura grava lives do TikTok e do X e baixa vídeos e fotos dos dois e do Instagram. Funciona no iPhone, no Android, no Windows, no Mac e no Linux. Tudo fica salvo no seu aparelho.
 
-**[Baixar a versão mais nova](https://github.com/lcsgsmz-star/captura/releases/latest)**, [ver o site oficial](https://capturavideo.duckdns.org) ou [saber o que mudou em cada versão](NOVIDADES.md).
+**[Baixar para o seu aparelho](#instalar)**, [ver o site oficial](https://capturavideo.duckdns.org) ou [saber o que mudou em cada versão](NOVIDADES.md).
 
 > O Captura é grátis para usar, mas não tem código aberto. Aqui ficam os arquivos para instalar e as informações sobre o programa. Veja a [licença](LICENSE.md).
 
@@ -57,7 +57,7 @@ Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtr
 
 ![A tela Meus vídeos, com lives, vídeos e fotos em uma grade.](imagens/meus-videos.webp)
 
-### No celular
+### No Android
 
 É o mesmo Captura, com a mesma conta, em celulares e tablets com Android 7 ou mais novo.
 
@@ -67,6 +67,14 @@ Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtr
 - **Leve em celulares simples.** Quando não há nada para fazer, a parte pesada se fecha sozinha.
 
 <img src="imagens/celular-ao-vivo.webp" alt="O Captura no celular, gravando uma live do TikTok." width="260"> <img src="imagens/celular-meus-videos.webp" alt="A tela Meus vídeos no celular, com os vídeos e as fotos salvos." width="260">
+
+### No iPhone
+
+Também é o mesmo Captura, com a mesma conta, em iPhones com o iOS 17.1 ou mais novo. Três coisas mudam:
+
+- **Grava com a tela apagada.** O som da live continua tocando, e é isso que mantém a gravação. Pode abaixar o volume, só não feche o Captura na lista de aplicativos abertos.
+- **Acompanha com o app aberto.** Para gravar os perfis que você acompanha, deixe o Captura na tela. Fechado, o iPhone só deixa ele procurar lives de vez em quando.
+- **Guarda no app Arquivos.** Os vídeos ficam na pasta Captura, em No Meu iPhone. Para levar um ao app Fotos, toque em Compartilhar e em Salvar Vídeo.
 
 ### Dois jeitos de usar
 
@@ -109,13 +117,30 @@ A versão completa ainda não está à venda.
 
 ## Instalar
 
-O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11, em computadores de 64 bits com um Linux de 2020 para cá e em celulares e tablets com Android 7 ou mais novo. As versões para iPhone e Mac chegam em breve.
+O Captura precisa de internet. Baixe o arquivo do seu aparelho aqui ou no [site oficial](https://capturavideo.duckdns.org):
+
+| Aparelho | Arquivo |
+|---|---|
+| iPhone com iOS 17.1 ou mais novo | [Captura-1.3.0.ipa](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.0/Captura-1.3.0.ipa) |
+| Celular ou tablet com Android 7 ou mais novo | [Captura-1.2.1-android.apk](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1-android.apk) |
+| Computador com Windows 10 ou 11 | [Captura-1.2.1.exe](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1.exe) |
+| Mac com chip da Apple, com macOS 13 ou mais novo | [Captura-1.3.0-mac-arm64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.0/Captura-1.3.0-mac-arm64.dmg) |
+| Mac com Intel, com macOS 13 ou mais novo | [Captura-1.3.0-mac-x64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.0/Captura-1.3.0-mac-x64.dmg) |
+| Ubuntu, Mint ou Debian de 2020 para cá, de 64 bits | [Captura-1.2.1.deb](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1.deb) |
+| Outro Linux de 2020 para cá, de 64 bits | [Captura-1.2.1.AppImage](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1.AppImage) |
+
+### iPhone
+
+O Captura não está na App Store. A [página do iPhone](https://capturavideo.duckdns.org/pt/iphone) tem um vídeo e o passo a passo de cada caminho:
+
+- **De graça, com um computador e um cabo.** Um programa chamado Sideloadly, para Windows e Mac, assina o Captura com a sua Conta Apple. A instalação vale 7 dias, que é o limite da Apple para contas gratuitas, e o computador renova.
+- **Pelo eSign, só com o iPhone.** Para quem tem um certificado da Apple no próprio nome. Ele vem da conta de desenvolvedor da Apple, que custa US$ 99 por ano. Não use um certificado que alguém passou para você: quando a Apple cancela, o app para de abrir na hora.
 
 ### Android
 
-1. **Baixe o arquivo** `Captura-1.2.1-android.apk`, na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). Ele serve em quase todo celular com Android 7 ou mais novo.
+1. **Baixe o arquivo** `Captura-1.2.1-android.apk`. Ele serve em quase todo celular com Android 7 ou mais novo.
 2. **Abra o arquivo.** O celular avisa que o navegador não pode instalar aplicativos. Toque em **Configurações**, ligue **Permitir desta fonte** e volte. Se o Play Protect mostrar um aviso, toque em **Mais detalhes** e em **Instalar mesmo assim**. Faça isso só com o arquivo baixado daqui ou do site oficial.
-3. **Entre na sua conta.** É a mesma do computador. Se ainda não tem, crie na primeira tela.
+3. **Entre na sua conta.** É a mesma dos outros aparelhos. Se ainda não tem, crie na primeira tela.
 4. **Aceite os dois pedidos do Captura.** Ao gravar ou acompanhar alguém pela primeira vez, ele pede para mostrar avisos e para continuar ligado com a tela apagada.
 
 <details>
@@ -128,15 +153,24 @@ O Captura precisa de internet. Ele funciona em computadores com Windows 10 ou 11
 | `x86_64` | Chromebooks e alguns tablets |
 | `x86` | Alguns celulares e tablets antigos |
 
-Se não souber qual é o seu, fique com o arquivo sem esses nomes. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
+Os quatro estão na [página da versão 1.2.1](https://github.com/lcsgsmz-star/captura/releases/tag/v1.2.1). Se não souber qual é o seu, fique com o arquivo da tabela de cima. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
 
 </details>
 
 ### Windows
 
-1. **Baixe o instalador** na [página de versões](https://github.com/lcsgsmz-star/captura/releases/latest) ou no [site oficial](https://capturavideo.duckdns.org). É o que termina em `.exe`. Vai tudo junto, e não é preciso ter senha de administrador.
+1. **Baixe o instalador**, que termina em `.exe`. Vai tudo junto, e não é preciso ter senha de administrador.
 2. **Abra o arquivo.** O Windows pode mostrar o aviso "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**. Ele aparece porque o instalador ainda não tem assinatura digital, que é paga. Faça isso só com o arquivo baixado daqui ou do site oficial.
 3. **Crie a sua conta** do Captura, com e-mail e senha, na primeira tela.
+
+### Mac
+
+1. **Baixe a versão do seu Mac.** No menu Apple, clique em Sobre Este Mac. Se aparecer Chip, ele é da Apple. Se aparecer Processador, é Intel.
+2. **Arraste para a pasta.** Abra o arquivo e arraste o Captura para a pasta Applications, que aparece ao lado dele.
+3. **Libere na primeira vez.** O Mac avisa que não abriu o Captura. Clique em OK, abra os Ajustes do Sistema, em Privacidade e Segurança, e clique em **Abrir Mesmo Assim**. O aviso aparece porque o Captura ainda não tem a verificação da Apple, que é paga. Faça isso só com o arquivo baixado daqui ou do site oficial.
+4. **Entre na sua conta** do Captura, ou crie uma na primeira tela.
+
+A [página do Mac](https://capturavideo.duckdns.org/pt/mac) mostra tudo isso em um vídeo de um minuto.
 
 ### Linux
 
@@ -147,10 +181,14 @@ Se não souber qual é o seu, fique com o arquivo sem esses nomes. Na primeira a
 <details>
 <summary>Conferir se o arquivo é o verdadeiro</summary>
 
-Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell (no Linux, o Terminal) na pasta do arquivo e compare:
+Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell (no Mac e no Linux, o Terminal) na pasta do arquivo e compare:
 
 ```powershell
 Get-FileHash ".\Captura-1.2.1.exe"
+```
+
+```bash
+shasum -a 256 Captura-1.3.0-mac-arm64.dmg
 ```
 
 ```bash
@@ -161,11 +199,13 @@ O resultado precisa ser igual ao código da versão. O mesmo código aparece no 
 
 </details>
 
-Para desinstalar, use as Configurações do Windows, em Aplicativos, ou a loja de aplicativos do Linux. O `.AppImage` não instala nada: basta apagar o arquivo. No computador, os vídeos e o histórico continuam no lugar. No Android, segure o ícone do Captura e escolha Desinstalar: os vídeos continuam no celular, e o histórico é apagado.
+Para desinstalar, use as Configurações do Windows, em Aplicativos, ou a loja de aplicativos do Linux. O `.AppImage` não instala nada: basta apagar o arquivo. No Mac, arraste o Captura da pasta Aplicativos para o Lixo. No computador, os vídeos e o histórico continuam no lugar. No Android, segure o ícone do Captura e escolha Desinstalar: os vídeos continuam no celular, e o histórico é apagado. No iPhone, os vídeos que estão no Captura são apagados junto com ele: antes, mande para o app Fotos os que quiser guardar.
 
 ## Atualizações
 
-O Captura confere sozinho se há versão nova, ao abrir e a cada 6 horas. Quando há, aparece o botão **Atualizar agora**. No Android, o celular pede a sua confirmação antes de instalar. Os seus vídeos e o seu histórico continuam como estão. Cada atualização é conferida antes de ser instalada, e o Captura recusa um arquivo que não tenha saído daqui.
+O Captura confere sozinho se há versão nova, ao abrir e a cada 6 horas. Quando há, aparece o botão **Atualizar agora**. No Android, o celular pede a sua confirmação antes de instalar. No iPhone, o botão abre a página de instalar, e a versão nova entra por cima da antiga. Os seus vídeos e o seu histórico continuam como estão.
+
+No computador e no Android, cada atualização é conferida antes de ser instalada, e o Captura recusa um arquivo que não tenha saído daqui.
 
 ## O que o Captura guarda sobre você
 
@@ -177,9 +217,9 @@ O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do p
 
 **Posso guardar qualquer vídeo?** Guarde só o que é seu ou o que você tem autorização para guardar.
 
-**Onde os arquivos ficam?** Em uma pasta chamada Captura. No computador, ela fica na sua pasta Vídeos. No celular, na pasta Download, e os vídeos aparecem na galeria. Dá para escolher outro lugar em Ajustes.
+**Onde os arquivos ficam?** Em uma pasta chamada Captura. No Windows e no Linux, ela fica na sua pasta Vídeos, e no Mac, na pasta Filmes. No Android, fica na pasta Download, e os vídeos aparecem na galeria. Nesses aparelhos, dá para escolher outro lugar em Ajustes. No iPhone, ela aparece no app Arquivos.
 
-**O celular fecha o Captura no meio da gravação. O que eu faço?** No Captura, abra Ajustes e vá até a parte Celular. Ali você libera os avisos e a bateria, e em algumas marcas aparece também o caminho para a tela que impede o fechamento. Se o Android fechar o Captura mesmo assim, ele volta sozinho e continua a gravar.
+**O Android fecha o Captura no meio da gravação. O que eu faço?** No Captura, abra Ajustes e vá até a parte Celular. Ali você libera os avisos e a bateria, e em algumas marcas aparece também o caminho para a tela que impede o fechamento. Se o Android fechar o Captura mesmo assim, ele volta sozinho e continua a gravar.
 
 **Esqueci a minha senha.** Escreva para [captura.contato.app@gmail.com](mailto:captura.contato.app@gmail.com), do e-mail da sua conta, e peça uma senha nova.
 
@@ -190,4 +230,4 @@ O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do p
 - Algo não funcionou, ou você tem uma ideia: [abra um aviso](https://github.com/lcsgsmz-star/captura/issues/new/choose). Ele é público, então não escreva senhas nem dados pessoais.
 - Assunto da sua conta, ou algo particular: [captura.contato.app@gmail.com](mailto:captura.contato.app@gmail.com).
 
-O Captura não tem ligação com o TikTok, o X, o Instagram, a Microsoft ou o Google. As pessoas e as publicações das imagens são desenhos feitos para a demonstração.
+O Captura não tem ligação com o TikTok, o X, o Instagram, a Apple, o Google, a Microsoft, o eSign ou o Sideloadly. As pessoas e as publicações das imagens são desenhos feitos para a demonstração.

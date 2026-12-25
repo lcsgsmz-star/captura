@@ -16,14 +16,27 @@ O aplicativo do Android leva o FFmpeg 8.1.3 montado por nós a partir do código
 - <https://code.videolan.org/videolan/x264/-/commit/b35605ace3ddf7c1a5d67a2eb553f034aef41d55>
 - <https://downloads.sourceforge.net/project/lame/lame/3.100/lame-3.100.tar.gz>
 
+O aplicativo do Mac também leva o FFmpeg 8.1.3 montado por nós a partir do código oficial, sem mudanças, com o x264, o LAME 3.100, o OpenSSL 3.5.10 e o zlib 1.3.2. Ele roda como um programa separado, sob a mesma GPL versão 3. A receita usada para montar vai dentro do aplicativo, no arquivo `conversor.sh`. O código-fonte está nos três endereços acima e nestes dois:
+
+- <https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz>
+- <https://github.com/madler/zlib/releases/download/v1.3.2/zlib-1.3.2.tar.gz>
+
+No aplicativo do iPhone, o FFmpeg 8.1.3 vai em partes separadas, sem nada que esteja sob a GPL, com o LAME 3.100 e o OpenSSL 3.5.10. Ele segue a [GNU LGPL versão 3](https://www.gnu.org/licenses/lgpl-3.0.html). A receita para montar as partes de novo e os arquivos que acrescentamos vão dentro do aplicativo, na pasta `conversor`.
+
 ## Os outros
 
 | Programa | Versão | Licença |
 |---|---|---|
-| Python | 3.14 | PSF-2.0 |
-| Microsoft WebView2 | | BSD-3-Clause |
-| Electron (Linux) | 45.8.2 | MIT |
-| D-DIN e Selawik (Linux) | | OFL-1.1 |
+| Python | 3.14 (no iPhone, 3.13) | PSF-2.0 |
+| Microsoft WebView2 (Windows) | | BSD-3-Clause |
+| Electron (Linux e Mac) | 45.8.2 | MIT |
+| OpenSSL (Mac e iPhone) | 3.5.10 | Apache-2.0 |
+| zlib (Mac) | 1.3.2 | Zlib |
+| libffi (iPhone) | 3.4.7 | MIT |
+| mpdecimal (iPhone) | 4.0.0 | BSD-2-Clause |
+| bzip2 (iPhone) | 1.0.8 | bzip2-1.0.6 |
+| XZ Utils (iPhone) | 5.6.4 | 0BSD |
+| D-DIN e Selawik | | OFL-1.1 |
 | Simple Icons | | CC0-1.0 |
 | annotated-doc | 0.0.7 | MIT |
 | annotated-types | 0.8.0 | MIT |

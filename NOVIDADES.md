@@ -1,5 +1,13 @@
 # O que mudou em cada versão
 
+## 1.3.0
+
+- O Captura agora funciona no iPhone, com o iOS 17.1 ou mais novo, e no Mac, com o macOS 13 ou mais novo. A conta é a mesma dos outros aparelhos.
+- No iPhone, a gravação continua com a tela apagada, e os vídeos ficam no app Arquivos.
+- No Mac, o Captura continua na barra de menus quando você fecha a janela.
+
+No Android, no Windows e no Linux, a versão continua a 1.2.1.
+
 ## 1.2.1
 
 - A versão grátis agora grava até 3 lives e baixa até 10 vídeos ao mesmo tempo.
