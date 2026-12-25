@@ -1,12 +1,22 @@
 # O que mudou em cada versão
 
+## 1.3.1
+
+A mesma versão em todos os aparelhos.
+
+- A atualização pelo próprio programa não para mais quando a internet falha: ela continua de onde parou.
+- Os seus ajustes, os perfis que você acompanha e as suas pesquisas ficam na sua conta. Ao entrar em outro aparelho, o Captura aparece do jeito que você deixou. Os vídeos e os logins das redes continuam só em cada aparelho.
+- **Relatar problema**, no menu, conta para a gente o que deu errado. Você vê o que vai junto antes de enviar.
+- A Lixeira agora fica no menu.
+- Quando o TikTok só mostra um vídeo para quem entrou na conta, o Captura explica isso e oferece a entrada.
+
+Se a sua versão for a 1.2.1 ou mais antiga e a atualização parar no meio, tente de novo ou baixe o arquivo pelo site e instale por cima. A partir da 1.3.1, ela continua sozinha.
+
 ## 1.3.0
 
 - O Captura agora funciona no iPhone, com o iOS 17.1 ou mais novo, e no Mac, com o macOS 13 ou mais novo. A conta é a mesma dos outros aparelhos.
 - No iPhone, a gravação continua com a tela apagada, e os vídeos ficam no app Arquivos.
 - No Mac, o Captura continua na barra de menus quando você fecha a janela.
-
-No Android, no Windows e no Linux, a versão continua a 1.2.1.
 
 ## 1.2.1
 

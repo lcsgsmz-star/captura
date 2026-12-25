@@ -53,7 +53,7 @@ Diga quem você quer acompanhar. O Captura confere a cada minuto e meio, mais ou
 
 ### Ver o que já salvei
 
-Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtros. O que você apaga vai para a Lixeira do computador.
+Lives, vídeos e fotos ficam em um lugar só, com player, cortes, pastas e filtros. O que você apaga vai para a Lixeira, que fica no menu, e dá para trazer de volta por 30 dias.
 
 ![A tela Meus vídeos, com lives, vídeos e fotos em uma grade.](imagens/meus-videos.webp)
 
@@ -83,6 +83,10 @@ O **modo simples** faz uma pergunta de cada vez e pede só o que falta. O **modo
 O Captura fala português, inglês e espanhol. Ele abre no idioma do aparelho, e dá para trocar em Ajustes.
 
 ![O painel do modo avançado.](imagens/painel.webp)
+
+### Trocar de aparelho
+
+Os seus ajustes, os perfis que você acompanha e as suas pesquisas ficam na sua conta. Entre com ela em outro aparelho e o Captura aparece do jeito que você deixou. Os vídeos e os logins das redes ficam só em cada aparelho.
 
 ## O que funciona em cada rede
 
@@ -121,13 +125,13 @@ O Captura precisa de internet. Baixe o arquivo do seu aparelho aqui ou no [site 
 
 | Aparelho | Arquivo |
 |---|---|
-| iPhone com iOS 17.1 ou mais novo | [Captura-1.3.0.ipa](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.0/Captura-1.3.0.ipa) |
-| Celular ou tablet com Android 7 ou mais novo | [Captura-1.2.1-android.apk](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1-android.apk) |
-| Computador com Windows 10 ou 11 | [Captura-1.2.1.exe](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1.exe) |
-| Mac com chip da Apple, com macOS 13 ou mais novo | [Captura-1.3.0-mac-arm64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.0/Captura-1.3.0-mac-arm64.dmg) |
-| Mac com Intel, com macOS 13 ou mais novo | [Captura-1.3.0-mac-x64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.0/Captura-1.3.0-mac-x64.dmg) |
-| Ubuntu, Mint ou Debian de 2020 para cá, de 64 bits | [Captura-1.2.1.deb](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1.deb) |
-| Outro Linux de 2020 para cá, de 64 bits | [Captura-1.2.1.AppImage](https://github.com/lcsgsmz-star/captura/releases/download/v1.2.1/Captura-1.2.1.AppImage) |
+| iPhone com iOS 17.1 ou mais novo | [Captura-1.3.1.ipa](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1.ipa) |
+| Celular ou tablet com Android 7 ou mais novo | [Captura-1.3.1-android.apk](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1-android.apk) |
+| Computador com Windows 10 ou 11 | [Captura-1.3.1.exe](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1.exe) |
+| Mac com chip da Apple, com macOS 13 ou mais novo | [Captura-1.3.1-mac-arm64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1-mac-arm64.dmg) |
+| Mac com Intel, com macOS 13 ou mais novo | [Captura-1.3.1-mac-x64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1-mac-x64.dmg) |
+| Ubuntu, Mint ou Debian de 2020 para cá, de 64 bits | [Captura-1.3.1.deb](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1.deb) |
+| Outro Linux de 2020 para cá, de 64 bits | [Captura-1.3.1.AppImage](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.1/Captura-1.3.1.AppImage) |
 
 ### iPhone
 
@@ -138,7 +142,7 @@ O Captura não está na App Store. A [página do iPhone](https://capturavideo.du
 
 ### Android
 
-1. **Baixe o arquivo** `Captura-1.2.1-android.apk`. Ele serve em quase todo celular com Android 7 ou mais novo.
+1. **Baixe o arquivo** `Captura-1.3.1-android.apk`. Ele serve em quase todo celular com Android 7 ou mais novo.
 2. **Abra o arquivo.** O celular avisa que o navegador não pode instalar aplicativos. Toque em **Configurações**, ligue **Permitir desta fonte** e volte. Se o Play Protect mostrar um aviso, toque em **Mais detalhes** e em **Instalar mesmo assim**. Faça isso só com o arquivo baixado daqui ou do site oficial.
 3. **Entre na sua conta.** É a mesma dos outros aparelhos. Se ainda não tem, crie na primeira tela.
 4. **Aceite os dois pedidos do Captura.** Ao gravar ou acompanhar alguém pela primeira vez, ele pede para mostrar avisos e para continuar ligado com a tela apagada.
@@ -153,7 +157,7 @@ O Captura não está na App Store. A [página do iPhone](https://capturavideo.du
 | `x86_64` | Chromebooks e alguns tablets |
 | `x86` | Alguns celulares e tablets antigos |
 
-Os quatro estão na [página da versão 1.2.1](https://github.com/lcsgsmz-star/captura/releases/tag/v1.2.1). Se não souber qual é o seu, fique com o arquivo da tabela de cima. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
+Os quatro estão na [página da versão 1.3.1](https://github.com/lcsgsmz-star/captura/releases/tag/v1.3.1). Se não souber qual é o seu, fique com o arquivo da tabela de cima. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
 
 </details>
 
@@ -184,15 +188,15 @@ A [página do Mac](https://capturavideo.duckdns.org/pt/mac) mostra tudo isso em 
 Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell (no Mac e no Linux, o Terminal) na pasta do arquivo e compare:
 
 ```powershell
-Get-FileHash ".\Captura-1.2.1.exe"
+Get-FileHash ".\Captura-1.3.1.exe"
 ```
 
 ```bash
-shasum -a 256 Captura-1.3.0-mac-arm64.dmg
+shasum -a 256 Captura-1.3.1-mac-arm64.dmg
 ```
 
 ```bash
-sha256sum Captura-1.2.1.deb
+sha256sum Captura-1.3.1.deb
 ```
 
 O resultado precisa ser igual ao código da versão. O mesmo código aparece no site oficial.
@@ -203,15 +207,15 @@ Para desinstalar, use as Configurações do Windows, em Aplicativos, ou a loja d
 
 ## Atualizações
 
-O Captura confere sozinho se há versão nova, ao abrir e a cada 6 horas. Quando há, aparece o botão **Atualizar agora**. No Android, o celular pede a sua confirmação antes de instalar. No iPhone, o botão abre a página de instalar, e a versão nova entra por cima da antiga. Os seus vídeos e o seu histórico continuam como estão.
+O Captura confere sozinho se há versão nova, ao abrir e a cada 6 horas. Quando há, aparece o botão **Atualizar agora**. No Android, o celular pede a sua confirmação antes de instalar. No iPhone, o botão abre a página de instalar, e a versão nova entra por cima da antiga. Os seus vídeos e o seu histórico continuam como estão. Se a internet cair no meio, a atualização continua de onde parou.
 
 No computador e no Android, cada atualização é conferida antes de ser instalada, e o Captura recusa um arquivo que não tenha saído daqui.
 
 ## O que o Captura guarda sobre você
 
-Os vídeos, os perfis que você procura e os logins das redes ficam só no seu computador ou no seu celular.
+Os vídeos, as fotos e os logins das redes ficam só no seu computador ou no seu celular.
 
-O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do programa, último uso, aceite dos termos e registros de acesso, por 6 meses. Em Ajustes você vê tudo isso e pode apagar a conta. O texto completo está em [O que o Captura guarda sobre você](https://capturavideo.duckdns.org/privacidade), e as regras de uso, nos [Termos](https://capturavideo.duckdns.org/termos).
+O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do programa, último uso, aceite dos termos e registros de acesso, por 6 meses. Guarda também os seus ajustes, os perfis que você acompanha, as suas pesquisas e os problemas que você relatar. Em Ajustes você vê tudo isso e pode apagar a conta. O texto completo está em [O que o Captura guarda sobre você](https://capturavideo.duckdns.org/privacidade), e as regras de uso, nos [Termos](https://capturavideo.duckdns.org/termos).
 
 ## Perguntas
 
@@ -227,7 +231,8 @@ O servidor guarda o que a conta precisa: e-mail, senha embaralhada, versão do p
 
 ## Falar com a gente
 
-- Algo não funcionou, ou você tem uma ideia: [abra um aviso](https://github.com/lcsgsmz-star/captura/issues/new/choose). Ele é público, então não escreva senhas nem dados pessoais.
+- Algo não funcionou: no Captura, abra **Relatar problema**, no menu. Você vê o que vai junto antes de enviar.
+- Você tem uma ideia: [abra um aviso](https://github.com/lcsgsmz-star/captura/issues/new/choose). Ele é público, então não escreva senhas nem dados pessoais.
 - Assunto da sua conta, ou algo particular: [captura.contato.app@gmail.com](mailto:captura.contato.app@gmail.com).
 
 O Captura não tem ligação com o TikTok, o X, o Instagram, a Apple, o Google, a Microsoft, o eSign ou o Sideloadly. As pessoas e as publicações das imagens são desenhos feitos para a demonstração.
