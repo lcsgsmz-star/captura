@@ -1,5 +1,11 @@
 # O que mudou em cada versão
 
+## 1.3.2
+
+- A sua conta passa a guardar em que tipo de aparelho você usa o Captura: Windows, Mac, Linux, Android ou iPhone. Vai só o nome do sistema.
+- Em Ajustes, na Conta do Captura, **Ver meus dados** mostra os aparelhos que você usa.
+- A página de Privacidade explica a mudança, e o app pede o seu aceite de novo.
+
 ## 1.3.1
 
 A mesma versão em todos os aparelhos.
