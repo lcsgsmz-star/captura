@@ -1,5 +1,10 @@
 # O que mudou em cada versão
 
+## 1.3.3
+
+- A entrada ficou mais simples: primeiro você escolhe **Criar conta** ou **Já tenho uma conta**, e os campos aparecem na tela seguinte.
+- Quando você sai da conta, o app lembra o seu e-mail para a próxima vez. Ele fica só no aparelho e é apagado se você apagar a conta.
+
 ## 1.3.2
 
 - A sua conta passa a guardar em que tipo de aparelho você usa o Captura: Windows, Mac, Linux, Android ou iPhone. Vai só o nome do sistema.

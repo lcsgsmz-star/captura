@@ -125,13 +125,13 @@ O Captura precisa de internet. Baixe o arquivo do seu aparelho aqui ou no [site 
 
 | Aparelho | Arquivo |
 |---|---|
-| iPhone com iOS 17.1 ou mais novo | [Captura-1.3.2.ipa](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2.ipa) |
-| Celular ou tablet com Android 7 ou mais novo | [Captura-1.3.2-android.apk](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2-android.apk) |
-| Computador com Windows 10 ou 11 | [Captura-1.3.2.exe](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2.exe) |
-| Mac com chip da Apple, com macOS 13 ou mais novo | [Captura-1.3.2-mac-arm64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2-mac-arm64.dmg) |
-| Mac com Intel, com macOS 13 ou mais novo | [Captura-1.3.2-mac-x64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2-mac-x64.dmg) |
-| Ubuntu, Mint ou Debian de 2020 para cá, de 64 bits | [Captura-1.3.2.deb](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2.deb) |
-| Outro Linux de 2020 para cá, de 64 bits | [Captura-1.3.2.AppImage](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.2/Captura-1.3.2.AppImage) |
+| iPhone com iOS 17.1 ou mais novo | [Captura-1.3.3.ipa](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3.ipa) |
+| Celular ou tablet com Android 7 ou mais novo | [Captura-1.3.3-android.apk](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3-android.apk) |
+| Computador com Windows 10 ou 11 | [Captura-1.3.3.exe](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3.exe) |
+| Mac com chip da Apple, com macOS 13 ou mais novo | [Captura-1.3.3-mac-arm64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3-mac-arm64.dmg) |
+| Mac com Intel, com macOS 13 ou mais novo | [Captura-1.3.3-mac-x64.dmg](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3-mac-x64.dmg) |
+| Ubuntu, Mint ou Debian de 2020 para cá, de 64 bits | [Captura-1.3.3.deb](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3.deb) |
+| Outro Linux de 2020 para cá, de 64 bits | [Captura-1.3.3.AppImage](https://github.com/lcsgsmz-star/captura/releases/download/v1.3.3/Captura-1.3.3.AppImage) |
 
 ### iPhone
 
@@ -142,7 +142,7 @@ O Captura não está na App Store. A [página do iPhone](https://capturavideo.du
 
 ### Android
 
-1. **Baixe o arquivo** `Captura-1.3.2-android.apk`. Ele serve em quase todo celular com Android 7 ou mais novo.
+1. **Baixe o arquivo** `Captura-1.3.3-android.apk`. Ele serve em quase todo celular com Android 7 ou mais novo.
 2. **Abra o arquivo.** O celular avisa que o navegador não pode instalar aplicativos. Toque em **Configurações**, ligue **Permitir desta fonte** e volte. Se o Play Protect mostrar um aviso, toque em **Mais detalhes** e em **Instalar mesmo assim**. Faça isso só com o arquivo baixado daqui ou do site oficial.
 3. **Entre na sua conta.** É a mesma dos outros aparelhos. Se ainda não tem, crie na primeira tela.
 4. **Aceite os dois pedidos do Captura.** Ao gravar ou acompanhar alguém pela primeira vez, ele pede para mostrar avisos e para continuar ligado com a tela apagada.
@@ -157,7 +157,7 @@ O Captura não está na App Store. A [página do iPhone](https://capturavideo.du
 | `x86_64` | Chromebooks e alguns tablets |
 | `x86` | Alguns celulares e tablets antigos |
 
-Os quatro estão na [página da versão 1.3.2](https://github.com/lcsgsmz-star/captura/releases/tag/v1.3.2). Se não souber qual é o seu, fique com o arquivo da tabela de cima. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
+Os quatro estão na [página da versão 1.3.3](https://github.com/lcsgsmz-star/captura/releases/tag/v1.3.3). Se não souber qual é o seu, fique com o arquivo da tabela de cima. Na primeira atualização, o Captura já baixa só a parte do seu aparelho.
 
 </details>
 
@@ -165,7 +165,7 @@ Os quatro estão na [página da versão 1.3.2](https://github.com/lcsgsmz-star/c
 
 1. **Baixe o instalador**, que termina em `.exe`. Vai tudo junto, e não é preciso ter senha de administrador.
 2. **Abra o arquivo.** O Windows pode mostrar o aviso "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**. Ele aparece porque o instalador ainda não tem assinatura digital, que é paga. Faça isso só com o arquivo baixado daqui ou do site oficial.
-3. **Crie a sua conta** do Captura, com e-mail e senha, na primeira tela.
+3. **Crie a sua conta** do Captura: na primeira tela, toque em Criar conta e use um e-mail e uma senha.
 
 ### Mac
 
@@ -188,15 +188,15 @@ A [página do Mac](https://capturavideo.duckdns.org/pt/mac) mostra tudo isso em 
 Cada versão traz um código, o SHA-256, na página dela. Abra o PowerShell (no Mac e no Linux, o Terminal) na pasta do arquivo e compare:
 
 ```powershell
-Get-FileHash ".\Captura-1.3.2.exe"
+Get-FileHash ".\Captura-1.3.3.exe"
 ```
 
 ```bash
-shasum -a 256 Captura-1.3.2-mac-arm64.dmg
+shasum -a 256 Captura-1.3.3-mac-arm64.dmg
 ```
 
 ```bash
-sha256sum Captura-1.3.2.deb
+sha256sum Captura-1.3.3.deb
 ```
 
 O resultado precisa ser igual ao código da versão. O mesmo código aparece no site oficial.
