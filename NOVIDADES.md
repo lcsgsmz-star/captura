@@ -1,5 +1,11 @@
 # O que mudou em cada versão
 
+## 1.4.0
+
+- Quem usa a versão grátis vai poder assinar a completa. Quando a venda abrir, o botão aparece em **Ajustes**, na Conta do Captura. O pagamento é no site, e o iPhone fica sem o botão.
+- **Ver meus dados** também mostra a sua assinatura.
+- Os Termos de uso e a Privacidade agora explicam a assinatura, e o app pede o seu aceite de novo.
+
 ## 1.3.3
 
 - A entrada ficou mais simples: primeiro você escolhe **Criar conta** ou **Já tenho uma conta**, e os campos aparecem na tela seguinte.
